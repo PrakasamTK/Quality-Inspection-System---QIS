@@ -1,0 +1,1234 @@
+{
+  "generated_from": "manufacturing_dataset.csv",
+  "class_balance": {
+    "total_records": 200000,
+    "defects": 13212,
+    "pass_count": 186788,
+    "defect_rate": 0.06606,
+    "imbalance_ratio": 14.137753557372086
+  },
+  "numeric_profile": [
+    {
+      "feature": "tool_wear_min",
+      "mean": 87.46193675,
+      "std": 52.44215191457142,
+      "min": 0.0,
+      "p25": 42.76,
+      "median": 85.91,
+      "p75": 129.16,
+      "max": 217.8,
+      "missing": 0,
+      "mean_pass": 82.59268234576098,
+      "mean_fail": 156.30225552528003,
+      "separation": 1.7468133117357387
+    },
+    {
+      "feature": "vibration_rms_mm_s",
+      "mean": 3.0186578440000003,
+      "std": 0.8049056607464536,
+      "min": 0.5629,
+      "p25": 2.3878,
+      "median": 2.99485,
+      "p75": 3.615225,
+      "max": 5.8182,
+      "missing": 0,
+      "mean_pass": 2.944629685525837,
+      "mean_fail": 4.065249704813805,
+      "separation": 1.6684805137126295
+    },
+    {
+      "feature": "cutting_force_n",
+      "mean": 454.28759025,
+      "std": 76.00303875000066,
+      "min": 184.98,
+      "p25": 400.5375,
+      "median": 452.16,
+      "p75": 505.8,
+      "max": 758.05,
+      "missing": 0,
+      "mean_pass": 449.01671820459563,
+      "mean_fail": 528.8058802603693,
+      "separation": 1.0982811403095665
+    },
+    {
+      "feature": "coolant_flow_lpm",
+      "mean": 16.73132365,
+      "std": 3.543379210320541,
+      "min": 1.0,
+      "p25": 15.6,
+      "median": 17.3,
+      "p75": 18.86,
+      "max": 27.3,
+      "missing": 0,
+      "mean_pass": 16.913951645716,
+      "mean_fail": 14.149374053890403,
+      "separation": 0.6540907654277489
+    },
+    {
+      "feature": "power_consumption_kw",
+      "mean": 9.800839675,
+      "std": 2.1233636631055743,
+      "min": 4.911,
+      "p25": 8.066,
+      "median": 9.395,
+      "p75": 11.32625,
+      "max": 16.606,
+      "missing": 0,
+      "mean_pass": 9.723240004711224,
+      "mean_fail": 10.897924689676051,
+      "separation": 0.5209831521720317
+    },
+    {
+      "feature": "cycle_time_s",
+      "mean": 94.77368759999997,
+      "std": 7.349630210692741,
+      "min": 62.46,
+      "p25": 89.78,
+      "median": 94.93,
+      "p75": 99.85,
+      "max": 125.19,
+      "missing": 0,
+      "mean_pass": 94.55955291560485,
+      "mean_fail": 97.80107099606418,
+      "separation": 0.4488631078557422
+    },
+    {
+      "feature": "ambient_temp_c",
+      "mean": 28.3616658,
+      "std": 3.7740648315757808,
+      "min": 15.88,
+      "p25": 25.8,
+      "median": 28.48,
+      "p75": 31.16,
+      "max": 39.94,
+      "missing": 0,
+      "mean_pass": 28.263559329293102,
+      "mean_fail": 29.74867090523766,
+      "separation": 0.4077734314703991
+    },
+    {
+      "feature": "machine_age_days",
+      "mean": 967.581,
+      "std": 328.9397875233689,
+      "min": 400.0,
+      "p25": 686.0,
+      "median": 971.0,
+      "p75": 1249.0,
+      "max": 1534.0,
+      "missing": 0,
+      "mean_pass": 959.4077617405829,
+      "mean_fail": 1083.1322282773237,
+      "separation": 0.38033146138466994
+    },
+    {
+      "feature": "hours_since_maintenance",
+      "mean": 139.515274,
+      "std": 83.42963563144353,
+      "min": 0.0,
+      "p25": 68.73,
+      "median": 136.66,
+      "p75": 205.17,
+      "max": 340.95,
+      "missing": 0,
+      "mean_pass": 137.37992783262308,
+      "mean_fail": 169.7042718740539,
+      "separation": 0.3793364502188973
+    },
+    {
+      "feature": "coolant_temp_c",
+      "mean": 46.707773450000005,
+      "std": 22.75460439126728,
+      "min": 17.69,
+      "p25": 32.0,
+      "median": 35.57,
+      "p75": 76.06,
+      "max": 96.59,
+      "missing": 0,
+      "mean_pass": 46.28092527357218,
+      "mean_fail": 52.742447774750225,
+      "separation": 0.2795793986744308
+    },
+    {
+      "feature": "ambient_humidity_pct",
+      "mean": 57.6985105,
+      "std": 10.002828660348822,
+      "min": 22.53,
+      "p25": 50.31,
+      "median": 57.77,
+      "p75": 65.06,
+      "max": 95.21,
+      "missing": 0,
+      "mean_pass": 57.51808622609589,
+      "mean_fail": 60.249304420224036,
+      "separation": 0.27637900010722566
+    },
+    {
+      "feature": "spindle_temp_c",
+      "mean": 102.3337659,
+      "std": 66.46485576384151,
+      "min": 38.68,
+      "p25": 61.11,
+      "median": 67.72,
+      "p75": 203.65,
+      "max": 232.75,
+      "missing": 0,
+      "mean_pass": 101.19975838918988,
+      "mean_fail": 118.36608462004239,
+      "separation": 0.25406718128931954
+    },
+    {
+      "feature": "hydraulic_pressure_bar",
+      "mean": 161.7336394,
+      "std": 6.667571598589905,
+      "min": 134.19,
+      "p25": 157.19,
+      "median": 161.77,
+      "p75": 166.31,
+      "max": 193.49,
+      "missing": 0,
+      "mean_pass": 161.82907429813477,
+      "mean_fail": 160.3844043293975,
+      "separation": 0.21582226313132802
+    },
+    {
+      "feature": "nominal_spindle_rpm",
+      "mean": 5265.73825,
+      "std": 4221.2589994129285,
+      "min": 900.0,
+      "p25": 1250.0,
+      "median": 4200.0,
+      "p75": 8200.0,
+      "max": 12500.0,
+      "missing": 0,
+      "mean_pass": 5207.855429684991,
+      "mean_fail": 6084.071298819255,
+      "separation": 0.19360254496639284
+    },
+    {
+      "feature": "spindle_speed_rpm",
+      "mean": 5264.809141000001,
+      "std": 4226.695981886095,
+      "min": 771.1,
+      "p25": 1311.3,
+      "median": 4198.0,
+      "p75": 8201.6,
+      "max": 14185.5,
+      "missing": 0,
+      "mean_pass": 5206.9098887508835,
+      "mean_fail": 6083.3745004541315,
+      "separation": 0.19338045079035204
+    },
+    {
+      "feature": "nominal_temp_c",
+      "mean": 97.91348,
+      "std": 66.27355275831057,
+      "min": 48.0,
+      "p25": 58.0,
+      "median": 62.0,
+      "p75": 208.0,
+      "max": 214.0,
+      "missing": 0,
+      "mean_pass": 97.10969120071954,
+      "mean_fail": 109.27724795640327,
+      "separation": 0.1803499099232617
+    },
+    {
+      "feature": "feed_rate_mm_min",
+      "mean": 223.8693303,
+      "std": 40.679613817481155,
+      "min": 94.03,
+      "p25": 191.79,
+      "median": 217.9,
+      "p75": 254.47,
+      "max": 357.08,
+      "missing": 0,
+      "mean_pass": 223.41524776752252,
+      "mean_fail": 230.28903723887376,
+      "separation": 0.16340467510341003
+    },
+    {
+      "feature": "tolerance_mm",
+      "mean": 0.0441422,
+      "std": 0.021293923929515235,
+      "min": 0.02,
+      "p25": 0.025,
+      "median": 0.03,
+      "p75": 0.06,
+      "max": 0.08,
+      "missing": 0,
+      "mean_pass": 0.044282903612651775,
+      "mean_fail": 0.04215296699969725,
+      "separation": 0.10130611239481542
+    },
+    {
+      "feature": "material_hardness_hb",
+      "mean": 204.2053397,
+      "std": 48.184134096717955,
+      "min": 103.81,
+      "p25": 164.45,
+      "median": 195.38,
+      "p75": 239.93,
+      "max": 317.94,
+      "missing": 0,
+      "mean_pass": 203.88483917596417,
+      "mean_fail": 208.7364971238268,
+      "separation": 0.10066273646986706
+    }
+  ],
+  "target_correlation": [
+    {
+      "feature": "tool_wear_min",
+      "pearson_r": 0.3491188117225714
+    },
+    {
+      "feature": "vibration_rms_mm_s",
+      "pearson_r": 0.34581454318083676
+    },
+    {
+      "feature": "cutting_force_n",
+      "pearson_r": 0.2607611010496201
+    },
+    {
+      "feature": "coolant_flow_lpm",
+      "pearson_r": -0.1937943045552667
+    },
+    {
+      "feature": "power_consumption_kw",
+      "pearson_r": 0.13741267187035194
+    },
+    {
+      "feature": "cycle_time_s",
+      "pearson_r": 0.1095501101032229
+    },
+    {
+      "feature": "ambient_temp_c",
+      "pearson_r": 0.09774163185969666
+    },
+    {
+      "feature": "hours_since_maintenance",
+      "pearson_r": 0.0962363697787492
+    },
+    {
+      "feature": "machine_age_days",
+      "pearson_r": 0.09342627662007842
+    },
+    {
+      "feature": "coolant_temp_c",
+      "pearson_r": 0.0705334992574955
+    },
+    {
+      "feature": "ambient_humidity_pct",
+      "pearson_r": 0.06782088078758819
+    },
+    {
+      "feature": "spindle_temp_c",
+      "pearson_r": 0.06415273165987449
+    },
+    {
+      "feature": "hydraulic_pressure_bar",
+      "pearson_r": -0.05381840412800936
+    },
+    {
+      "feature": "nominal_spindle_rpm",
+      "pearson_r": 0.05155834562017643
+    },
+    {
+      "feature": "spindle_speed_rpm",
+      "pearson_r": 0.05150664157990995
+    },
+    {
+      "feature": "nominal_temp_c",
+      "pearson_r": 0.04560295515185715
+    },
+    {
+      "feature": "feed_rate_mm_min",
+      "pearson_r": 0.041970994869047026
+    },
+    {
+      "feature": "material_hardness_hb",
+      "pearson_r": 0.02501013145213744
+    },
+    {
+      "feature": "tolerance_mm",
+      "pearson_r": -0.024845105161862963
+    }
+  ],
+  "defect_rate_by_machine": [
+    {
+      "key": "M-12",
+      "inspected": 16848,
+      "defects": 2711,
+      "defect_rate": 0.16090930674264006
+    },
+    {
+      "key": "M-08",
+      "inspected": 16813,
+      "defects": 2003,
+      "defect_rate": 0.11913400344971153
+    },
+    {
+      "key": "M-11",
+      "inspected": 16498,
+      "defects": 1437,
+      "defect_rate": 0.087101466844466
+    },
+    {
+      "key": "M-04",
+      "inspected": 16782,
+      "defects": 1431,
+      "defect_rate": 0.08526993207007508
+    },
+    {
+      "key": "M-07",
+      "inspected": 16696,
+      "defects": 1362,
+      "defect_rate": 0.0815764254911356
+    },
+    {
+      "key": "M-10",
+      "inspected": 16576,
+      "defects": 945,
+      "defect_rate": 0.057010135135135136
+    },
+    {
+      "key": "M-03",
+      "inspected": 16616,
+      "defects": 794,
+      "defect_rate": 0.04778526721232547
+    },
+    {
+      "key": "M-06",
+      "inspected": 16553,
+      "defects": 755,
+      "defect_rate": 0.04561106748021507
+    },
+    {
+      "key": "M-02",
+      "inspected": 16569,
+      "defects": 591,
+      "defect_rate": 0.035669020459894986
+    },
+    {
+      "key": "M-05",
+      "inspected": 16613,
+      "defects": 439,
+      "defect_rate": 0.026425088785890567
+    },
+    {
+      "key": "M-01",
+      "inspected": 16622,
+      "defects": 385,
+      "defect_rate": 0.02316207435928288
+    },
+    {
+      "key": "M-09",
+      "inspected": 16814,
+      "defects": 359,
+      "defect_rate": 0.02135125490662543
+    }
+  ],
+  "defect_rate_by_machine_type": [
+    {
+      "key": "GRINDER",
+      "inspected": 33346,
+      "defects": 4148,
+      "defect_rate": 0.12439273076231032
+    },
+    {
+      "key": "INJECTION_MOLDER",
+      "inspected": 50062,
+      "defects": 4120,
+      "defect_rate": 0.08229795054132875
+    },
+    {
+      "key": "CNC_LATHE",
+      "inspected": 33395,
+      "defects": 1870,
+      "defect_rate": 0.05599640664770175
+    },
+    {
+      "key": "HYDRAULIC_PRESS",
+      "inspected": 33390,
+      "defects": 1304,
+      "defect_rate": 0.03905360886492962
+    },
+    {
+      "key": "CNC_MILL",
+      "inspected": 49807,
+      "defects": 1770,
+      "defect_rate": 0.03553717348967013
+    }
+  ],
+  "defect_rate_by_shift": [
+    {
+      "key": "A",
+      "inspected": 66252,
+      "defects": 5219,
+      "defect_rate": 0.07877498037795086
+    },
+    {
+      "key": "C",
+      "inspected": 67043,
+      "defects": 4069,
+      "defect_rate": 0.06069239145026326
+    },
+    {
+      "key": "B",
+      "inspected": 66705,
+      "defects": 3924,
+      "defect_rate": 0.05882617494940409
+    }
+  ],
+  "defect_rate_by_product": [
+    {
+      "key": "PRD-1005",
+      "inspected": 33212,
+      "defects": 2451,
+      "defect_rate": 0.07379862700228833
+    },
+    {
+      "key": "PRD-1002",
+      "inspected": 33422,
+      "defects": 2437,
+      "defect_rate": 0.07291604332475615
+    },
+    {
+      "key": "PRD-1004",
+      "inspected": 33554,
+      "defects": 2295,
+      "defect_rate": 0.06839721046671038
+    },
+    {
+      "key": "PRD-1001",
+      "inspected": 33259,
+      "defects": 2130,
+      "defect_rate": 0.06404281547851709
+    },
+    {
+      "key": "PRD-1003",
+      "inspected": 33225,
+      "defects": 2050,
+      "defect_rate": 0.06170052671181339
+    },
+    {
+      "key": "PRD-1006",
+      "inspected": 33328,
+      "defects": 1849,
+      "defect_rate": 0.05547887662025924
+    }
+  ],
+  "defect_rate_by_line": [
+    {
+      "key": "LINE-C",
+      "inspected": 66736,
+      "defects": 5452,
+      "defect_rate": 0.0816950371613522
+    },
+    {
+      "key": "LINE-B",
+      "inspected": 66675,
+      "defects": 4559,
+      "defect_rate": 0.06837645294338207
+    },
+    {
+      "key": "LINE-A",
+      "inspected": 66589,
+      "defects": 3201,
+      "defect_rate": 0.04807100271816667
+    }
+  ],
+  "defect_types": [
+    {
+      "type": "CRACK",
+      "count": 6036
+    },
+    {
+      "type": "DIMENSIONAL",
+      "count": 2977
+    },
+    {
+      "type": "CONTAMINATION",
+      "count": 1674
+    },
+    {
+      "type": "SURFACE_FINISH",
+      "count": 1333
+    },
+    {
+      "type": "WARPAGE",
+      "count": 1192
+    }
+  ],
+  "defect_severities": [
+    {
+      "severity": "CRITICAL",
+      "count": 11314
+    },
+    {
+      "severity": "MAJOR",
+      "count": 1710
+    },
+    {
+      "severity": "MINOR",
+      "count": 188
+    }
+  ],
+  "daily_trend": [
+    {
+      "date": "2026-01-06",
+      "inspected": 1707,
+      "defects": 121,
+      "defect_rate": 0.07088459285295841
+    },
+    {
+      "date": "2026-01-07",
+      "inspected": 2125,
+      "defects": 152,
+      "defect_rate": 0.07152941176470588
+    },
+    {
+      "date": "2026-01-08",
+      "inspected": 2161,
+      "defects": 127,
+      "defect_rate": 0.05876908838500694
+    },
+    {
+      "date": "2026-01-09",
+      "inspected": 2200,
+      "defects": 144,
+      "defect_rate": 0.06545454545454546
+    },
+    {
+      "date": "2026-01-10",
+      "inspected": 2183,
+      "defects": 109,
+      "defect_rate": 0.04993128721942281
+    },
+    {
+      "date": "2026-01-11",
+      "inspected": 2152,
+      "defects": 158,
+      "defect_rate": 0.07342007434944238
+    },
+    {
+      "date": "2026-01-12",
+      "inspected": 2280,
+      "defects": 131,
+      "defect_rate": 0.05745614035087719
+    },
+    {
+      "date": "2026-01-13",
+      "inspected": 2249,
+      "defects": 184,
+      "defect_rate": 0.08181413961760782
+    },
+    {
+      "date": "2026-01-14",
+      "inspected": 2297,
+      "defects": 157,
+      "defect_rate": 0.06835002176752286
+    },
+    {
+      "date": "2026-01-15",
+      "inspected": 2243,
+      "defects": 153,
+      "defect_rate": 0.06821221578243424
+    },
+    {
+      "date": "2026-01-16",
+      "inspected": 2201,
+      "defects": 185,
+      "defect_rate": 0.08405270331667423
+    },
+    {
+      "date": "2026-01-17",
+      "inspected": 2217,
+      "defects": 228,
+      "defect_rate": 0.10284167794316644
+    },
+    {
+      "date": "2026-01-18",
+      "inspected": 2186,
+      "defects": 170,
+      "defect_rate": 0.0777676120768527
+    },
+    {
+      "date": "2026-01-19",
+      "inspected": 2262,
+      "defects": 155,
+      "defect_rate": 0.06852343059239611
+    },
+    {
+      "date": "2026-01-20",
+      "inspected": 2281,
+      "defects": 233,
+      "defect_rate": 0.10214818062253397
+    },
+    {
+      "date": "2026-01-21",
+      "inspected": 2340,
+      "defects": 185,
+      "defect_rate": 0.07905982905982906
+    },
+    {
+      "date": "2026-01-22",
+      "inspected": 2166,
+      "defects": 128,
+      "defect_rate": 0.05909510618651893
+    },
+    {
+      "date": "2026-01-23",
+      "inspected": 2201,
+      "defects": 184,
+      "defect_rate": 0.08359836437982734
+    },
+    {
+      "date": "2026-01-24",
+      "inspected": 2311,
+      "defects": 181,
+      "defect_rate": 0.0783210731285158
+    },
+    {
+      "date": "2026-01-25",
+      "inspected": 2200,
+      "defects": 162,
+      "defect_rate": 0.07363636363636364
+    },
+    {
+      "date": "2026-01-26",
+      "inspected": 2300,
+      "defects": 244,
+      "defect_rate": 0.10608695652173913
+    },
+    {
+      "date": "2026-01-27",
+      "inspected": 2239,
+      "defects": 203,
+      "defect_rate": 0.09066547565877624
+    },
+    {
+      "date": "2026-01-28",
+      "inspected": 2222,
+      "defects": 259,
+      "defect_rate": 0.11656165616561656
+    },
+    {
+      "date": "2026-01-29",
+      "inspected": 2208,
+      "defects": 206,
+      "defect_rate": 0.09329710144927536
+    },
+    {
+      "date": "2026-01-30",
+      "inspected": 2188,
+      "defects": 249,
+      "defect_rate": 0.11380255941499086
+    },
+    {
+      "date": "2026-01-31",
+      "inspected": 2206,
+      "defects": 331,
+      "defect_rate": 0.1500453309156845
+    },
+    {
+      "date": "2026-02-01",
+      "inspected": 2247,
+      "defects": 224,
+      "defect_rate": 0.09968847352024922
+    },
+    {
+      "date": "2026-02-02",
+      "inspected": 2232,
+      "defects": 166,
+      "defect_rate": 0.07437275985663082
+    },
+    {
+      "date": "2026-02-03",
+      "inspected": 2229,
+      "defects": 169,
+      "defect_rate": 0.07581875280394795
+    },
+    {
+      "date": "2026-02-04",
+      "inspected": 2177,
+      "defects": 105,
+      "defect_rate": 0.04823151125401929
+    },
+    {
+      "date": "2026-02-05",
+      "inspected": 2174,
+      "defects": 140,
+      "defect_rate": 0.06439742410303588
+    },
+    {
+      "date": "2026-02-06",
+      "inspected": 2221,
+      "defects": 235,
+      "defect_rate": 0.10580819450697884
+    },
+    {
+      "date": "2026-02-07",
+      "inspected": 2174,
+      "defects": 235,
+      "defect_rate": 0.10809567617295308
+    },
+    {
+      "date": "2026-02-08",
+      "inspected": 2215,
+      "defects": 204,
+      "defect_rate": 0.09209932279909706
+    },
+    {
+      "date": "2026-02-09",
+      "inspected": 2219,
+      "defects": 210,
+      "defect_rate": 0.0946372239747634
+    },
+    {
+      "date": "2026-02-10",
+      "inspected": 2287,
+      "defects": 279,
+      "defect_rate": 0.1219938784433756
+    },
+    {
+      "date": "2026-02-11",
+      "inspected": 2216,
+      "defects": 231,
+      "defect_rate": 0.10424187725631769
+    },
+    {
+      "date": "2026-02-12",
+      "inspected": 2228,
+      "defects": 224,
+      "defect_rate": 0.10053859964093358
+    },
+    {
+      "date": "2026-02-13",
+      "inspected": 2298,
+      "defects": 219,
+      "defect_rate": 0.09530026109660575
+    },
+    {
+      "date": "2026-02-14",
+      "inspected": 2182,
+      "defects": 183,
+      "defect_rate": 0.0838680109990834
+    },
+    {
+      "date": "2026-02-15",
+      "inspected": 2268,
+      "defects": 149,
+      "defect_rate": 0.06569664902998236
+    },
+    {
+      "date": "2026-02-16",
+      "inspected": 2179,
+      "defects": 140,
+      "defect_rate": 0.06424965580541533
+    },
+    {
+      "date": "2026-02-17",
+      "inspected": 2188,
+      "defects": 160,
+      "defect_rate": 0.07312614259597806
+    },
+    {
+      "date": "2026-02-18",
+      "inspected": 2249,
+      "defects": 157,
+      "defect_rate": 0.06980880391285016
+    },
+    {
+      "date": "2026-02-19",
+      "inspected": 2258,
+      "defects": 174,
+      "defect_rate": 0.07705934455270151
+    },
+    {
+      "date": "2026-02-20",
+      "inspected": 2224,
+      "defects": 202,
+      "defect_rate": 0.09082733812949641
+    },
+    {
+      "date": "2026-02-21",
+      "inspected": 2154,
+      "defects": 181,
+      "defect_rate": 0.0840297121634169
+    },
+    {
+      "date": "2026-02-22",
+      "inspected": 2187,
+      "defects": 178,
+      "defect_rate": 0.08139003200731595
+    },
+    {
+      "date": "2026-02-23",
+      "inspected": 2222,
+      "defects": 144,
+      "defect_rate": 0.06480648064806481
+    },
+    {
+      "date": "2026-02-24",
+      "inspected": 2260,
+      "defects": 194,
+      "defect_rate": 0.08584070796460178
+    },
+    {
+      "date": "2026-02-25",
+      "inspected": 2195,
+      "defects": 146,
+      "defect_rate": 0.06651480637813212
+    },
+    {
+      "date": "2026-02-26",
+      "inspected": 2244,
+      "defects": 169,
+      "defect_rate": 0.07531194295900179
+    },
+    {
+      "date": "2026-02-27",
+      "inspected": 2225,
+      "defects": 126,
+      "defect_rate": 0.05662921348314607
+    },
+    {
+      "date": "2026-02-28",
+      "inspected": 2171,
+      "defects": 167,
+      "defect_rate": 0.07692307692307693
+    },
+    {
+      "date": "2026-03-01",
+      "inspected": 2145,
+      "defects": 111,
+      "defect_rate": 0.05174825174825175
+    },
+    {
+      "date": "2026-03-02",
+      "inspected": 2239,
+      "defects": 98,
+      "defect_rate": 0.04376953997320232
+    },
+    {
+      "date": "2026-03-03",
+      "inspected": 2268,
+      "defects": 113,
+      "defect_rate": 0.04982363315696649
+    },
+    {
+      "date": "2026-03-04",
+      "inspected": 2231,
+      "defects": 116,
+      "defect_rate": 0.05199462124607799
+    },
+    {
+      "date": "2026-03-05",
+      "inspected": 2253,
+      "defects": 125,
+      "defect_rate": 0.055481580115401684
+    },
+    {
+      "date": "2026-03-06",
+      "inspected": 2201,
+      "defects": 116,
+      "defect_rate": 0.052703316674238984
+    },
+    {
+      "date": "2026-03-07",
+      "inspected": 2162,
+      "defects": 125,
+      "defect_rate": 0.057816836262719704
+    },
+    {
+      "date": "2026-03-08",
+      "inspected": 2183,
+      "defects": 108,
+      "defect_rate": 0.049473202015574896
+    },
+    {
+      "date": "2026-03-09",
+      "inspected": 2217,
+      "defects": 104,
+      "defect_rate": 0.04691023906179522
+    },
+    {
+      "date": "2026-03-10",
+      "inspected": 2168,
+      "defects": 109,
+      "defect_rate": 0.050276752767527674
+    },
+    {
+      "date": "2026-03-11",
+      "inspected": 2277,
+      "defects": 145,
+      "defect_rate": 0.06368028107158542
+    },
+    {
+      "date": "2026-03-12",
+      "inspected": 2214,
+      "defects": 112,
+      "defect_rate": 0.05058717253839205
+    },
+    {
+      "date": "2026-03-13",
+      "inspected": 2185,
+      "defects": 82,
+      "defect_rate": 0.037528604118993135
+    },
+    {
+      "date": "2026-03-14",
+      "inspected": 2272,
+      "defects": 121,
+      "defect_rate": 0.053257042253521125
+    },
+    {
+      "date": "2026-03-15",
+      "inspected": 2256,
+      "defects": 96,
+      "defect_rate": 0.0425531914893617
+    },
+    {
+      "date": "2026-03-16",
+      "inspected": 2224,
+      "defects": 58,
+      "defect_rate": 0.026079136690647483
+    },
+    {
+      "date": "2026-03-17",
+      "inspected": 2199,
+      "defects": 65,
+      "defect_rate": 0.02955889040472942
+    },
+    {
+      "date": "2026-03-18",
+      "inspected": 2312,
+      "defects": 96,
+      "defect_rate": 0.04152249134948097
+    },
+    {
+      "date": "2026-03-19",
+      "inspected": 2263,
+      "defects": 82,
+      "defect_rate": 0.03623508616880247
+    },
+    {
+      "date": "2026-03-20",
+      "inspected": 2192,
+      "defects": 79,
+      "defect_rate": 0.03604014598540146
+    },
+    {
+      "date": "2026-03-21",
+      "inspected": 2209,
+      "defects": 72,
+      "defect_rate": 0.032593933906745136
+    },
+    {
+      "date": "2026-03-22",
+      "inspected": 2174,
+      "defects": 83,
+      "defect_rate": 0.038178472861085555
+    },
+    {
+      "date": "2026-03-23",
+      "inspected": 2271,
+      "defects": 84,
+      "defect_rate": 0.036988110964332896
+    },
+    {
+      "date": "2026-03-24",
+      "inspected": 2284,
+      "defects": 100,
+      "defect_rate": 0.043782837127845885
+    },
+    {
+      "date": "2026-03-25",
+      "inspected": 2191,
+      "defects": 98,
+      "defect_rate": 0.04472843450479233
+    },
+    {
+      "date": "2026-03-26",
+      "inspected": 2194,
+      "defects": 63,
+      "defect_rate": 0.02871467639015497
+    },
+    {
+      "date": "2026-03-27",
+      "inspected": 2192,
+      "defects": 68,
+      "defect_rate": 0.03102189781021898
+    },
+    {
+      "date": "2026-03-28",
+      "inspected": 2224,
+      "defects": 97,
+      "defect_rate": 0.043615107913669064
+    },
+    {
+      "date": "2026-03-29",
+      "inspected": 2279,
+      "defects": 81,
+      "defect_rate": 0.03554190434401053
+    },
+    {
+      "date": "2026-03-30",
+      "inspected": 2230,
+      "defects": 81,
+      "defect_rate": 0.03632286995515695
+    },
+    {
+      "date": "2026-03-31",
+      "inspected": 2241,
+      "defects": 61,
+      "defect_rate": 0.027219991075412762
+    },
+    {
+      "date": "2026-04-01",
+      "inspected": 2289,
+      "defects": 86,
+      "defect_rate": 0.037570991699432066
+    },
+    {
+      "date": "2026-04-02",
+      "inspected": 2166,
+      "defects": 86,
+      "defect_rate": 0.03970452446906741
+    },
+    {
+      "date": "2026-04-03",
+      "inspected": 2154,
+      "defects": 63,
+      "defect_rate": 0.02924791086350975
+    },
+    {
+      "date": "2026-04-04",
+      "inspected": 2227,
+      "defects": 86,
+      "defect_rate": 0.038616973506960035
+    },
+    {
+      "date": "2026-04-05",
+      "inspected": 2223,
+      "defects": 72,
+      "defect_rate": 0.032388663967611336
+    },
+    {
+      "date": "2026-04-06",
+      "inspected": 543,
+      "defects": 20,
+      "defect_rate": 0.03683241252302026
+    }
+  ],
+  "tool_wear_risk_curve": [
+    {
+      "bin_center": 5.336,
+      "inspected": 12840,
+      "defect_rate": 0.00031152647975077883
+    },
+    {
+      "bin_center": 16.335,
+      "inspected": 12741,
+      "defect_rate": 0.0008633545247625775
+    },
+    {
+      "bin_center": 27.225,
+      "inspected": 12640,
+      "defect_rate": 0.0015822784810126582
+    },
+    {
+      "bin_center": 38.115,
+      "inspected": 12758,
+      "defect_rate": 0.002116319172284057
+    },
+    {
+      "bin_center": 49.005,
+      "inspected": 12704,
+      "defect_rate": 0.002991183879093199
+    },
+    {
+      "bin_center": 59.895,
+      "inspected": 12628,
+      "defect_rate": 0.005305669939816281
+    },
+    {
+      "bin_center": 70.785,
+      "inspected": 12560,
+      "defect_rate": 0.00660828025477707
+    },
+    {
+      "bin_center": 81.67500000000001,
+      "inspected": 12486,
+      "defect_rate": 0.014816594585936248
+    },
+    {
+      "bin_center": 92.565,
+      "inspected": 12605,
+      "defect_rate": 0.020388734629115432
+    },
+    {
+      "bin_center": 103.45500000000001,
+      "inspected": 12769,
+      "defect_rate": 0.03281384603336205
+    },
+    {
+      "bin_center": 114.345,
+      "inspected": 12432,
+      "defect_rate": 0.05067567567567568
+    },
+    {
+      "bin_center": 125.23500000000001,
+      "inspected": 12665,
+      "defect_rate": 0.06790367153572839
+    },
+    {
+      "bin_center": 136.125,
+      "inspected": 12246,
+      "defect_rate": 0.10264576188143067
+    },
+    {
+      "bin_center": 147.015,
+      "inspected": 10280,
+      "defect_rate": 0.14708171206225681
+    },
+    {
+      "bin_center": 157.905,
+      "inspected": 8515,
+      "defect_rate": 0.2005871990604815
+    },
+    {
+      "bin_center": 168.79500000000002,
+      "inspected": 6572,
+      "defect_rate": 0.2678027997565429
+    },
+    {
+      "bin_center": 179.685,
+      "inspected": 5191,
+      "defect_rate": 0.34713927952225004
+    },
+    {
+      "bin_center": 190.575,
+      "inspected": 3072,
+      "defect_rate": 0.4352213541666667
+    },
+    {
+      "bin_center": 201.465,
+      "inspected": 2075,
+      "defect_rate": 0.5291566265060241
+    },
+    {
+      "bin_center": 212.35500000000002,
+      "inspected": 221,
+      "defect_rate": 0.6199095022624435
+    }
+  ],
+  "excluded_from_features": {
+    "columns": [
+      "surface_roughness_ra",
+      "dimensional_deviation_mm",
+      "wall_thickness_mm"
+    ],
+    "reason": "post-process metrology \u2014 known only after production, would leak the label"
+  }
+}

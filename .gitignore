@@ -1,0 +1,26 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- data (regenerate with `python ml/generate_dataset.py`) ---
+data/manufacturing_dataset.csv
+
+# --- database ---
+backend/qis.db
+backend/qis.db-wal
+backend/qis.db-shm
+
+# --- node ---
+node_modules/
+frontend/dist/
+.vite/
+
+# --- env / editors ---
+.env
+.DS_Store
+.idea/
+.vscode/
+frontend/tsconfig.tsbuildinfo

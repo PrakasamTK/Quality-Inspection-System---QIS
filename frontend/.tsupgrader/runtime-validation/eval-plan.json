@@ -1,0 +1,23 @@
+{
+  "projectType": "webapp",
+  "assertions": [
+    {
+      "name": "install-deps",
+      "type": "exit-code",
+      "command": "npm install",
+      "expected": "0"
+    },
+    {
+      "name": "build-pass",
+      "type": "exit-code",
+      "command": "npm run build",
+      "expected": "0"
+    },
+    {
+      "name": "tests-pass",
+      "type": "exit-code",
+      "command": "npm run lint",
+      "expected": "0"
+    }
+  ]
+}

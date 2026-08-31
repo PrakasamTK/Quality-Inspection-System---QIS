@@ -1,0 +1,207 @@
+[
+  {
+    "feature": "load_severity_score",
+    "gain": 1306.4395751953125,
+    "normalized": 0.3162686524119043
+  },
+  {
+    "feature": "wear_thermal_interaction",
+    "gain": 713.7053833007812,
+    "normalized": 0.17277694589274384
+  },
+  {
+    "feature": "coolant_starved",
+    "gain": 419.0459289550781,
+    "normalized": 0.10144448604100484
+  },
+  {
+    "feature": "vibration_rms_mm_s",
+    "gain": 100.2682113647461,
+    "normalized": 0.02427337068638582
+  },
+  {
+    "feature": "tool_wear_min",
+    "gain": 80.71479034423828,
+    "normalized": 0.01953979231535853
+  },
+  {
+    "feature": "maintenance_debt_index",
+    "gain": 75.97661590576172,
+    "normalized": 0.01839275415683866
+  },
+  {
+    "feature": "hours_since_maintenance",
+    "gain": 69.83646392822266,
+    "normalized": 0.01690631909439021
+  },
+  {
+    "feature": "coolant_flow_lpm",
+    "gain": 58.776695251464844,
+    "normalized": 0.014228921530968532
+  },
+  {
+    "feature": "hardness_feed_interaction",
+    "gain": 54.50251007080078,
+    "normalized": 0.013194207937693112
+  },
+  {
+    "feature": "thermal_load_index",
+    "gain": 54.37895584106445,
+    "normalized": 0.013164297385012054
+  },
+  {
+    "feature": "ambient_humidity_pct",
+    "gain": 49.458919525146484,
+    "normalized": 0.011973233301378198
+  },
+  {
+    "feature": "is_night_shift",
+    "gain": 49.44782257080078,
+    "normalized": 0.011970546901744088
+  },
+  {
+    "feature": "humidity_temp_index",
+    "gain": 48.015533447265625,
+    "normalized": 0.011623812035803602
+  },
+  {
+    "feature": "specific_cutting_energy",
+    "gain": 46.97019577026367,
+    "normalized": 0.01137075208209593
+  },
+  {
+    "feature": "tool_wear_ratio",
+    "gain": 43.89400863647461,
+    "normalized": 0.010626055137941542
+  },
+  {
+    "feature": "cutting_force_n",
+    "gain": 43.40169906616211,
+    "normalized": 0.010506874666583775
+  },
+  {
+    "feature": "machine_age_days",
+    "gain": 42.13371658325195,
+    "normalized": 0.010199915876628302
+  },
+  {
+    "feature": "feed_rate_mm_min",
+    "gain": 41.75920104980469,
+    "normalized": 0.010109251505064861
+  },
+  {
+    "feature": "nominal_temp_c",
+    "gain": 41.444847106933594,
+    "normalized": 0.01003315131659855
+  },
+  {
+    "feature": "coolant_efficiency",
+    "gain": 41.04826736450195,
+    "normalized": 0.009937145544043808
+  },
+  {
+    "feature": "tolerance_mm",
+    "gain": 40.77326965332031,
+    "normalized": 0.009870572885665197
+  },
+  {
+    "feature": "material_hardness_hb",
+    "gain": 40.10152053833008,
+    "normalized": 0.00970795289818886
+  },
+  {
+    "feature": "machine_type",
+    "gain": 39.997737884521484,
+    "normalized": 0.00968282873578061
+  },
+  {
+    "feature": "throughput_rate",
+    "gain": 37.44905090332031,
+    "normalized": 0.009065831354295322
+  },
+  {
+    "feature": "spindle_speed_deviation_pct",
+    "gain": 36.8056755065918,
+    "normalized": 0.008910080201634562
+  },
+  {
+    "feature": "force_per_rpm",
+    "gain": 36.59478759765625,
+    "normalized": 0.008859027526841671
+  },
+  {
+    "feature": "spindle_speed_rpm",
+    "gain": 36.433895111083984,
+    "normalized": 0.008820077964322636
+  },
+  {
+    "feature": "spindle_speed_deviation",
+    "gain": 36.262657165527344,
+    "normalized": 0.00877862392747988
+  },
+  {
+    "feature": "ambient_temp_c",
+    "gain": 36.03377914428711,
+    "normalized": 0.008723216126982463
+  },
+  {
+    "feature": "vibration_per_wear",
+    "gain": 35.802276611328125,
+    "normalized": 0.008667172973116786
+  },
+  {
+    "feature": "power_consumption_kw",
+    "gain": 35.57715606689453,
+    "normalized": 0.008612674799171311
+  },
+  {
+    "feature": "cycle_time_s",
+    "gain": 35.51503372192383,
+    "normalized": 0.008597635948005451
+  },
+  {
+    "feature": "coolant_temp_c",
+    "gain": 35.453765869140625,
+    "normalized": 0.008582803956075769
+  },
+  {
+    "feature": "power_per_force",
+    "gain": 35.13904571533203,
+    "normalized": 0.008506615113651096
+  },
+  {
+    "feature": "spindle_temp_c",
+    "gain": 35.033164978027344,
+    "normalized": 0.008480983037939729
+  },
+  {
+    "feature": "hour_of_day",
+    "gain": 35.02024459838867,
+    "normalized": 0.008477855215471276
+  },
+  {
+    "feature": "thermal_deviation_abs",
+    "gain": 34.6191291809082,
+    "normalized": 0.008380751426703073
+  },
+  {
+    "feature": "thermal_deviation",
+    "gain": 33.63039016723633,
+    "normalized": 0.008141393126955969
+  },
+  {
+    "feature": "hydraulic_pressure_bar",
+    "gain": 33.59514236450195,
+    "normalized": 0.00813286018346364
+  },
+  {
+    "feature": "is_weekend",
+    "gain": 30.765472412109375,
+    "normalized": 0.007447841205467766
+  },
+  {
+    "feature": "nominal_spindle_rpm",
+    "gain": 28.968059539794922,
+    "normalized": 0.007012715572604328
+  }
+]

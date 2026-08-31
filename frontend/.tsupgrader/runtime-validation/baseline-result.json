@@ -1,0 +1,50 @@
+{
+  "planHash": "1071f6360109c149dfc1aa830d57707053dfacba8faf8c0386b7a1c55d6f0c9f",
+  "phase": "baseline",
+  "recordedAtUtc": "2026-07-30T03:00:15.7028674Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "install-deps",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "\u003Cspawn error: An error occurred trying to start process \u0027npm install\u0027 with working directory \u0027d:\\qis\\frontend\u0027. The system cannot find the file specified.\u003E\n",
+        "durationMs": 543
+      },
+      {
+        "name": "build-pass",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "\u003Cspawn error: An error occurred trying to start process \u0027npm run build\u0027 with working directory \u0027d:\\qis\\frontend\u0027. The system cannot find the file specified.\u003E\n",
+        "durationMs": 6
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "\u003Cspawn error: An error occurred trying to start process \u0027npm run lint\u0027 with working directory \u0027d:\\qis\\frontend\u0027. The system cannot find the file specified.\u003E\n",
+        "durationMs": 7
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: qis-api
+    environment:
+      QIS_ENV: production
+      QIS_SIMULATOR_ENABLED: "true"
+      QIS_CORS_ORIGINS: '["http://localhost:8080"]'
+    volumes:
+      - qis-db:/app/backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: qis-web
+    depends_on:
+      - api
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+volumes:
+  qis-db:

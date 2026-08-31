@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "spindle_speed_deviation_pct",
+    "gain": 1457.874755859375,
+    "normalized": 0.5765620436066273
+  },
+  {
+    "feature": "cooling_burden",
+    "gain": 258.15313720703125,
+    "normalized": 0.10209470995593882
+  },
+  {
+    "feature": "tool_wear_min",
+    "gain": 136.3263702392578,
+    "normalized": 0.05391451515757086
+  },
+  {
+    "feature": "tool_wear_ratio",
+    "gain": 118.26609802246094,
+    "normalized": 0.04677201720597534
+  },
+  {
+    "feature": "mechanical_power_w",
+    "gain": 103.7811508178711,
+    "normalized": 0.04104349304555151
+  },
+  {
+    "feature": "strain_nm_min",
+    "gain": 61.56993865966797,
+    "normalized": 0.02434975262153249
+  },
+  {
+    "feature": "strain_rate",
+    "gain": 55.97777557373047,
+    "normalized": 0.022138157308525593
+  },
+  {
+    "feature": "torque_nm",
+    "gain": 52.29876708984375,
+    "normalized": 0.020683178654570183
+  },
+  {
+    "feature": "power_per_rpm",
+    "gain": 45.74668884277344,
+    "normalized": 0.018091954951149545
+  },
+  {
+    "feature": "spindle_speed_rpm",
+    "gain": 45.14714813232422,
+    "normalized": 0.017854847877409038
+  },
+  {
+    "feature": "spindle_speed_deviation",
+    "gain": 44.76753234863281,
+    "normalized": 0.01770471697545688
+  },
+  {
+    "feature": "temp_gap_c",
+    "gain": 25.254995346069336,
+    "normalized": 0.009987875617904
+  },
+  {
+    "feature": "wear_thermal_interaction",
+    "gain": 20.144973754882812,
+    "normalized": 0.007966958197084978
+  },
+  {
+    "feature": "is_night_shift",
+    "gain": 19.82048797607422,
+    "normalized": 0.007838630175079487
+  },
+  {
+    "feature": "spindle_temp_c",
+    "gain": 15.639404296875,
+    "normalized": 0.006185090225313084
+  },
+  {
+    "feature": "hour_of_day",
+    "gain": 15.42447280883789,
+    "normalized": 0.006100088864613179
+  },
+  {
+    "feature": "is_weekend",
+    "gain": 13.639673233032227,
+    "normalized": 0.0053942342041089835
+  },
+  {
+    "feature": "thermal_deviation_abs",
+    "gain": 13.610956192016602,
+    "normalized": 0.005382877154549165
+  },
+  {
+    "feature": "ambient_temp_c",
+    "gain": 12.696843147277832,
+    "normalized": 0.00502136263964052
+  },
+  {
+    "feature": "thermal_deviation",
+    "gain": 12.424094200134277,
+    "normalized": 0.004913495561398983
+  }
+]

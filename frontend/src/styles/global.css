@@ -1,0 +1,517 @@
+@import './tokens.css';
+
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.5;
+  color: var(--chalk);
+  background: var(--oxide-900);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+}
+
+/* Floor-plate backdrop: a faint diagonal hatch, like machine guarding. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.55;
+  background:
+    radial-gradient(1200px 700px at 78% -10%, rgba(242, 161, 27, 0.05), transparent 62%),
+    radial-gradient(900px 600px at 0% 100%, rgba(110, 155, 126, 0.04), transparent 60%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(237, 228, 216, 0.012) 0px,
+      rgba(237, 228, 216, 0.012) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ==========================================================================
+   Scrollbars — thin machined tracks
+   ========================================================================== */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--oxide-900);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--edge);
+  border-radius: 0;
+  border: 2px solid var(--oxide-900);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--edge-bright);
+}
+
+/* ==========================================================================
+   Type roles
+   ========================================================================== */
+.eyebrow {
+  font-family: var(--font-display);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--graphite);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.02;
+}
+
+.data {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.muted {
+  color: var(--graphite);
+}
+
+/* ==========================================================================
+   Panel — the core surface. Bevel top, shadow bottom: a bolted-on plate.
+   ========================================================================== */
+.panel {
+  position: relative;
+  background: linear-gradient(180deg, var(--panel-raised) 0%, var(--panel) 42%, var(--oxide-700) 100%);
+  border: 1px solid var(--edge);
+  border-top-color: var(--edge-bright);
+  border-radius: var(--radius);
+  box-shadow: var(--lift-1);
+}
+
+.panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  border-bottom: 1px solid var(--edge-hairline);
+}
+
+.panel__body {
+  padding: var(--sp-4);
+}
+
+/* Corner rivets — four dots, drawn with a single element via box-shadow. */
+.panel--riveted::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--edge-bright);
+  box-shadow:
+    calc(100% - 6px + 3px) 0 0 0 var(--edge-bright),
+    0 0 0 0 var(--edge-bright);
+  opacity: 0.7;
+}
+
+/* ==========================================================================
+   Animations
+   ========================================================================== */
+@keyframes qis-lamp-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+  50% {
+    opacity: 0.55;
+    filter: brightness(1.5);
+  }
+}
+
+@keyframes qis-flicker {
+  0%,
+  92%,
+  100% {
+    opacity: 1;
+  }
+  93% {
+    opacity: 0.82;
+  }
+  95% {
+    opacity: 1;
+  }
+  97% {
+    opacity: 0.88;
+  }
+}
+
+@keyframes qis-sweep {
+  from {
+    transform: translateX(-120%);
+  }
+  to {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes qis-stamp {
+  0% {
+    transform: scale(2.4) rotate(-14deg);
+    opacity: 0;
+  }
+  55% {
+    transform: scale(0.92) rotate(-3deg);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(1.04) rotate(0deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes qis-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  18% {
+    transform: translateX(-4px);
+  }
+  38% {
+    transform: translateX(4px);
+  }
+  58% {
+    transform: translateX(-2px);
+  }
+  78% {
+    transform: translateX(2px);
+  }
+}
+
+@keyframes qis-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes qis-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes qis-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* A thin amber light travelling along the top edge of a live panel. */
+.live-rail {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  overflow: hidden;
+}
+.live-rail::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 34%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, var(--amber), transparent);
+  animation: qis-sweep 3.4s var(--ease-in-out) infinite;
+}
+
+.flicker {
+  animation: qis-flicker 7s linear infinite;
+}
+
+.stamp {
+  animation: qis-stamp 420ms var(--ease-mech) both;
+}
+
+.shake {
+  animation: qis-shake 420ms var(--ease-in-out);
+}
+
+.rise {
+  animation: qis-rise var(--dur) var(--ease-out) both;
+}
+
+/* ==========================================================================
+   Buttons & controls
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 7px 14px;
+  font-family: var(--font-display);
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--chalk-dim);
+  background: linear-gradient(180deg, var(--panel-raised), var(--oxide-700));
+  border: 1px solid var(--edge);
+  border-top-color: var(--edge-bright);
+  border-radius: var(--radius);
+  transition:
+    color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-mech),
+    box-shadow var(--dur-fast) var(--ease-out);
+}
+
+.btn:hover {
+  color: var(--chalk);
+  border-color: var(--edge-bright);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.btn:active {
+  transform: translateY(1px);
+  box-shadow: var(--inset);
+}
+
+.btn--primary {
+  color: var(--oxide-900);
+  background: linear-gradient(180deg, var(--amber), var(--amber-dim));
+  border-color: var(--amber-dim);
+  border-top-color: #ffc457;
+}
+.btn--primary:hover {
+  color: var(--oxide-900);
+  box-shadow: 0 4px 18px var(--amber-glow);
+}
+
+.btn--ghost {
+  background: transparent;
+  border-color: var(--edge-hairline);
+}
+
+.btn[aria-pressed='true'] {
+  color: var(--amber);
+  border-color: var(--amber-dim);
+  box-shadow: inset 0 0 0 1px rgba(242, 161, 27, 0.18);
+}
+
+.field {
+  padding: 7px 10px;
+  font-family: var(--font-data);
+  font-size: var(--step--1);
+  color: var(--chalk);
+  background: var(--oxide-900);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  box-shadow: var(--inset);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.field:hover {
+  border-color: var(--edge-bright);
+}
+.field:focus {
+  outline: none;
+  border-color: var(--amber-dim);
+}
+
+/* ==========================================================================
+   Badges
+   ========================================================================== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  font-family: var(--font-display);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+.badge--pass {
+  color: var(--enamel-bright);
+  background: rgba(110, 155, 126, 0.1);
+}
+.badge--fail {
+  color: var(--hazard-bright);
+  background: rgba(216, 65, 47, 0.12);
+}
+.badge--low {
+  color: var(--band-low);
+  background: rgba(110, 155, 126, 0.1);
+}
+.badge--elevated {
+  color: var(--band-elevated);
+  background: rgba(201, 162, 39, 0.12);
+}
+.badge--high {
+  color: var(--band-high);
+  background: rgba(242, 161, 27, 0.12);
+}
+.badge--critical {
+  color: var(--band-critical);
+  background: rgba(216, 65, 47, 0.14);
+}
+.badge--muted {
+  color: var(--graphite);
+  background: transparent;
+}
+
+/* ==========================================================================
+   Tables
+   ========================================================================== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--step--1);
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 9px var(--sp-3);
+  font-family: var(--font-display);
+  font-size: var(--step--2);
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  text-align: left;
+  color: var(--graphite);
+  background: var(--oxide-700);
+  border-bottom: 1px solid var(--edge);
+}
+
+.table td {
+  padding: 8px var(--sp-3);
+  border-bottom: 1px solid var(--edge-hairline);
+  white-space: nowrap;
+}
+
+.table tbody tr {
+  transition: background var(--dur-fast) var(--ease-out);
+  cursor: pointer;
+}
+.table tbody tr:hover {
+  background: rgba(242, 161, 27, 0.05);
+}
+.table tbody tr[data-selected='true'] {
+  background: rgba(242, 161, 27, 0.09);
+  box-shadow: inset 3px 0 0 var(--amber);
+}
+
+/* ==========================================================================
+   Utilities
+   ========================================================================== */
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.row--between {
+  justify-content: space-between;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.grid {
+  display: grid;
+  gap: var(--sp-4);
+}
+.spacer {
+  flex: 1;
+}
+.hairline {
+  height: 1px;
+  background: var(--edge-hairline);
+}
+
+/* ==========================================================================
+   Reduced motion — the floor is noisy enough for some people already.
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .live-rail::after {
+    display: none;
+  }
+}

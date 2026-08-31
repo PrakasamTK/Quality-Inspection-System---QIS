@@ -1,0 +1,121 @@
+/* ==========================================================================
+   QIS design tokens
+
+   Direction: machine-tool vernacular. The reference is not a SaaS dashboard —
+   it is the control panel bolted to a CNC machine: warm oxide enamel, an amber
+   DRO (digital readout), and the red/amber/green andon stack light that tells
+   a floor supervisor the state of a line from thirty metres away.
+
+   Colour is a three-signal system (run / caution / stop) borrowed from ISO
+   safety signage, not a single decorative accent. Nothing here is neon; the
+   amber is the warm glow of a readout tube, and the green is machine enamel.
+   ========================================================================== */
+
+:root {
+  /* --- surfaces: warm carbon, like oiled cast iron ---------------------- */
+  --oxide-900: #12100e;
+  --oxide-800: #171310;
+  --oxide-700: #1f1a15;
+  --oxide-600: #262019;
+  --panel: #211b16;
+  --panel-raised: #2b241c;
+
+  /* --- edges: machined bevels ------------------------------------------ */
+  --edge: #3a312a;
+  --edge-bright: #4d4136;
+  --edge-hairline: rgba(237, 228, 216, 0.08);
+
+  /* --- signal system (andon) ------------------------------------------- */
+  --amber: #f2a11b;
+  --amber-dim: #b9781a;
+  --amber-glow: rgba(242, 161, 27, 0.28);
+  --enamel: #6e9b7e;
+  --enamel-bright: #8fc09f;
+  --enamel-glow: rgba(110, 155, 126, 0.26);
+  --hazard: #d8412f;
+  --hazard-bright: #f2604d;
+  --hazard-glow: rgba(216, 65, 47, 0.3);
+
+  /* --- type ------------------------------------------------------------ */
+  --chalk: #ede4d8;
+  --chalk-dim: #c3b6a6;
+  --graphite: #9a8e80;
+  --graphite-dim: #6f665c;
+
+  /* --- risk bands ------------------------------------------------------- */
+  --band-low: var(--enamel);
+  --band-elevated: #c9a227;
+  --band-high: var(--amber);
+  --band-critical: var(--hazard);
+
+  /* --- typography ------------------------------------------------------- */
+  --font-display: 'Saira Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-data: 'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace;
+
+  --step--2: 0.6875rem;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+  --step-4: 2.75rem;
+  --step-5: 3.75rem;
+
+  /* --- spacing ---------------------------------------------------------- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  /* --- geometry --------------------------------------------------------- */
+  --radius: 3px;
+  --radius-lg: 5px;
+  --rail-w: 220px;
+  --rail-w-collapsed: 68px;
+
+  /* --- motion ----------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-mech: cubic-bezier(0.34, 1.4, 0.64, 1); /* slight overshoot: relay snap */
+  --dur-fast: 140ms;
+  --dur: 260ms;
+  --dur-slow: 520ms;
+
+  /* --- elevation -------------------------------------------------------- */
+  --lift-1: 0 1px 0 rgba(237, 228, 216, 0.05) inset,
+            0 2px 8px rgba(0, 0, 0, 0.45);
+  --lift-2: 0 1px 0 rgba(237, 228, 216, 0.07) inset,
+            0 8px 26px rgba(0, 0, 0, 0.55);
+  --inset: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Brushed-metal noise, used sparingly on raised panels. */
+.texture-brushed {
+  background-image: repeating-linear-gradient(
+    92deg,
+    rgba(237, 228, 216, 0.016) 0px,
+    rgba(237, 228, 216, 0.016) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* Scanline shimmer for the DRO readout only. */
+.texture-scanline::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.22) 0px,
+    rgba(0, 0, 0, 0.22) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  mix-blend-mode: multiply;
+}
